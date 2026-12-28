@@ -1,0 +1,368 @@
+
+{
+  "services": [
+    {
+      "id": "ai_strategy",
+      "name": "AI Strategy Consulting",
+      "category": "AI & Data",
+      "description": "Help organisations define their AI vision, strategy, priorities and roadmap, aligning AI investments with business objectives.",
+      "business_problems": [
+        "Lack of a clear AI strategy",
+        "Uncertainty about where to invest in AI",
+        "Difficulty identifying high-value AI use cases",
+        "Lack of AI governance and operating models",
+        "Limited organisational AI readiness"
+      ],
+      "capabilities": [
+        "AI maturity assessments",
+        "AI strategy development",
+        "AI opportunity identification",
+        "AI roadmap definition",
+        "AI governance frameworks",
+        "AI adoption and change management"
+      ],
+      "business_value": [
+        "Better prioritisation of AI investments",
+        "Improved business alignment",
+        "Reduced implementation risks",
+        "Faster identification of business opportunities",
+        "Increased organisational AI readiness"
+      ],
+      "target_industries": [
+        "Energy",
+        "Financial Services",
+        "Insurance",
+        "Retail",
+        "Manufacturing",
+        "Healthcare",
+        "Public Sector"
+      ],
+      "buyer_roles": [
+        "CEO",
+        "Chief Information Officer",
+        "Chief Digital Officer",
+        "Chief Data Officer",
+        "Chief Technology Officer",
+        "Head of Strategy",
+        "Head of Innovation"
+      ]
+    },
+    {
+      "id": "agentic_ai",
+      "name": "Agentic AI Solutions",
+      "category": "AI & Data",
+      "description": "Design and implement AI agents and multi-agent workflows that automate complex business processes and support decision-making.",
+      "business_problems": [
+        "High volumes of repetitive knowledge work",
+        "Fragmented business processes",
+        "Manual information gathering and analysis",
+        "Slow decision-making",
+        "Limited automation across business functions"
+      ],
+      "capabilities": [
+        "AI agent development",
+        "Multi-agent system design",
+        "Agentic workflow automation",
+        "Enterprise system integration",
+        "Human-in-the-loop workflows",
+        "AI agent monitoring and evaluation"
+      ],
+      "business_value": [
+        "Reduced manual workload",
+        "Improved process efficiency",
+        "Faster information processing",
+        "More scalable business operations",
+        "Improved employee productivity"
+      ],
+      "target_industries": [
+        "Energy",
+        "Financial Services",
+        "Insurance",
+        "Retail",
+        "Manufacturing",
+        "Healthcare",
+        "Professional Services"
+      ],
+      "buyer_roles": [
+        "Chief Information Officer",
+        "Chief Technology Officer",
+        "Chief Digital Officer",
+        "Chief Operating Officer",
+        "Head of Automation",
+        "Head of Innovation",
+        "Head of Operations"
+      ]
+    },
+    {
+      "id": "data_engineering",
+      "name": "Data Engineering",
+      "category": "AI & Data",
+      "description": "Build modern data platforms and engineering capabilities that enable organisations to manage, integrate and use data effectively.",
+      "business_problems": [
+        "Data silos across the organisation",
+        "Poor data quality",
+        "Legacy data infrastructure",
+        "Slow reporting and analytics",
+        "Difficulty accessing reliable business data"
+      ],
+      "capabilities": [
+        "Data architecture design",
+        "Data lakehouse implementation",
+        "ETL and ELT pipelines",
+        "Data integration",
+        "Data quality management",
+        "Cloud data platforms"
+      ],
+      "business_value": [
+        "Improved data accessibility",
+        "More reliable business information",
+        "Faster analytics and reporting",
+        "Reduced data management complexity",
+        "Better foundations for AI adoption"
+      ],
+      "target_industries": [
+        "Energy",
+        "Financial Services",
+        "Insurance",
+        "Retail",
+        "Telecommunications",
+        "Manufacturing",
+        "Public Sector"
+      ],
+      "buyer_roles": [
+        "Chief Data Officer",
+        "Chief Information Officer",
+        "Chief Technology Officer",
+        "Head of Data",
+        "Head of Analytics",
+        "Head of Business Intelligence"
+      ]
+    },
+    {
+      "id": "it_modernisation",
+      "name": "IT & Application Modernisation",
+      "category": "IT & Technology",
+      "description": "Modernise legacy applications, technology environments and IT operating models to improve agility, scalability and reliability.",
+      "business_problems": [
+        "Legacy applications with high maintenance costs",
+        "Complex technology environments",
+        "Limited system scalability",
+        "Technical debt",
+        "Difficulty integrating business systems"
+      ],
+      "capabilities": [
+        "Application modernisation",
+        "Legacy system transformation",
+        "Software architecture",
+        "API development and integration",
+        "DevOps implementation",
+        "Application maintenance and support"
+      ],
+      "business_value": [
+        "Reduced technical debt",
+        "Improved application performance",
+        "Lower maintenance complexity",
+        "Greater business agility",
+        "Improved system interoperability"
+      ],
+      "target_industries": [
+        "Financial Services",
+        "Insurance",
+        "Energy",
+        "Retail",
+        "Telecommunications",
+        "Public Sector"
+      ],
+      "buyer_roles": [
+        "Chief Information Officer",
+        "Chief Technology Officer",
+        "IT Director",
+        "Head of Applications",
+        "Enterprise Architect"
+      ]
+    },
+    {
+      "id": "application_management",
+      "name": "Application Management Services",
+      "category": "IT & Technology",
+      "description": "Manage, maintain, support and continuously improve business applications to ensure their availability, performance, security and alignment with business needs.",
+      "business_problems": [
+        "High application maintenance costs",
+        "Frequent application incidents and service disruptions",
+        "Limited internal IT support capacity",
+        "Growing application complexity",
+        "Lack of continuous application improvement",
+        "Difficulty managing multiple application vendors"
+      ],
+      "capabilities": [
+        "Application maintenance and support",
+        "Application monitoring and incident management",
+        "Application performance optimisation",
+        "Application lifecycle management",
+        "Application upgrades and enhancements",
+        "IT service management",
+        "Application portfolio management"
+      ],
+      "business_value": [
+        "Improved application availability and reliability",
+        "Reduced application operating costs",
+        "Faster incident resolution",
+        "Improved user experience",
+        "Greater operational efficiency",
+        "Predictable application support and maintenance"
+      ],
+      "target_industries": [
+        "Financial Services",
+        "Insurance",
+        "Energy",
+        "Retail",
+        "Telecommunications",
+        "Manufacturing",
+        "Public Sector"
+      ],
+      "buyer_roles": [
+        "Chief Information Officer",
+        "Chief Technology Officer",
+        "IT Director",
+        "Head of Applications",
+        "Head of IT Operations",
+        "Application Manager",
+        "Service Delivery Manager"
+      ]
+    },
+    {
+      "id": "cloud_services",
+      "name": "Cloud Transformation",
+      "category": "Cloud",
+      "description": "Support organisations in adopting, migrating and optimising cloud platforms and operating models.",
+      "business_problems": [
+        "High infrastructure operating costs",
+        "Limited infrastructure scalability",
+        "Outdated on-premises environments",
+        "Complex cloud environments",
+        "Lack of cloud governance"
+      ],
+      "capabilities": [
+        "Cloud readiness assessments",
+        "Cloud migration",
+        "Cloud architecture",
+        "Cloud optimisation",
+        "Hybrid and multi-cloud solutions",
+        "Cloud governance and security"
+      ],
+      "business_value": [
+        "Improved infrastructure scalability",
+        "Optimised technology costs",
+        "Greater operational flexibility",
+        "Improved service resilience",
+        "Faster technology delivery"
+      ],
+      "target_industries": [
+        "Financial Services",
+        "Insurance",
+        "Energy",
+        "Retail",
+        "Manufacturing",
+        "Public Sector"
+      ],
+      "buyer_roles": [
+        "Chief Information Officer",
+        "Chief Technology Officer",
+        "IT Director",
+        "Infrastructure Director",
+        "Cloud Architect",
+        "Head of IT Operations"
+      ]
+    },
+    {
+      "id": "cybersecurity",
+      "name": "Cybersecurity Services",
+      "category": "Cybersecurity",
+      "description": "Strengthen organisational security through risk assessments, security architecture, governance and continuous protection capabilities.",
+      "business_problems": [
+        "Increasing cybersecurity threats",
+        "Insufficient security visibility",
+        "Regulatory compliance challenges",
+        "Weak identity and access management",
+        "Limited incident response capabilities"
+      ],
+      "capabilities": [
+        "Cybersecurity assessments",
+        "Security architecture",
+        "Identity and access management",
+        "Security operations",
+        "Incident response planning",
+        "Security governance and compliance"
+      ],
+      "business_value": [
+        "Reduced cyber risk exposure",
+        "Improved security resilience",
+        "Better regulatory readiness",
+        "Improved threat detection",
+        "Greater business continuity"
+      ],
+      "target_industries": [
+        "Financial Services",
+        "Insurance",
+        "Energy",
+        "Healthcare",
+        "Telecommunications",
+        "Public Sector"
+      ],
+      "buyer_roles": [
+        "Chief Information Security Officer",
+        "Chief Information Officer",
+        "Chief Risk Officer",
+        "IT Security Director",
+        "Head of Cybersecurity",
+        "Data Protection Officer"
+      ]
+    },
+    {
+      "id": "digital_transformation",
+      "name": "Digital Transformation Consulting",
+      "category": "Digital Transformation",
+      "description": "Help organisations transform business processes, operating models and customer experiences through technology and organisational change.",
+      "business_problems": [
+        "Inefficient business processes",
+        "Fragmented customer experiences",
+        "Slow digital transformation initiatives",
+        "Disconnected technology investments",
+        "Resistance to organisational change"
+      ],
+      "capabilities": [
+        "Digital transformation strategy",
+        "Business process redesign",
+        "Operating model transformation",
+        "Digital experience design",
+        "Process automation",
+        "Change management"
+      ],
+      "business_value": [
+        "Improved operational efficiency",
+        "Better customer experiences",
+        "Reduced process complexity",
+        "Improved organisational agility",
+        "Greater return on technology investments"
+      ],
+      "target_industries": [
+        "Energy",
+        "Financial Services",
+        "Insurance",
+        "Retail",
+        "Manufacturing",
+        "Public Sector"
+      ],
+      "buyer_roles": [
+        "Chief Digital Officer",
+        "Chief Operating Officer",
+        "Chief Information Officer",
+        "Head of Transformation",
+        "Head of Strategy",
+        "Head of Business Operations"
+      ]
+    }
+  ]
+}
+
+

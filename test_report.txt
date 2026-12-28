@@ -1,0 +1,15 @@
+SalesIQ Sample Report
+
+Company: Atlantic Energy Solutions Headquarters: Lisbon, Portugal
+Industry: Energy and Utilities
+
+Strategic Priorities: - Artificial Intelligence - Cloud Transformation -
+Data Engineering - Cybersecurity
+
+The company is investing in AI and cloud transformation to improve
+operational efficiency.
+
+TXT EXTRACTION TEST: If this sentence appears in your terminal output,
+the TXT extraction function has successfully read this sample document.
+
+End of sample report.

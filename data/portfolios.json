@@ -1,0 +1,32 @@
+{
+    "companies": [
+        {
+            "company_id": "it_4_all",
+            "company_name": "IT-4-ALL",
+            "created_at": "2026-12-26T13:14:45.274604+00:00",
+            "documents": [
+                {
+                    "document_id": "ae3cc3c6-a887-4ab2-a7c3-a9d25f36f2c1",
+                    "source_file": "IT-4-ALL_Service_Portfolio.docx",
+                    "total_chunks": 12,
+                    "ingestion_date": "2026-12-26T13:20:54.321519+00:00",
+                    "status": "success"
+                }
+            ]
+        },
+        {
+            "company_id": "demo_consulting",
+            "company_name": "Demo Consulting",
+            "created_at": "2026-12-26T13:37:43.277981+00:00",
+            "documents": [
+                {
+                    "document_id": "925a289d-1423-423d-9973-3785fcb8ae64",
+                    "source_file": "test_portfolio.txt",
+                    "total_chunks": 1,
+                    "ingestion_date": "2026-12-26T13:38:46.939895+00:00",
+                    "status": "success"
+                }
+            ]
+        }
+    ]
+}
